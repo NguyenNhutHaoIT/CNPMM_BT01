@@ -1,6 +1,6 @@
 import { Sequelize } from 'sequelize';
 
-const sequelize = new Sequelize('node_fulltask', 'root', '2357', {
+const sequelize = new Sequelize('node_fulltask', 'root', '123456789', {
     host: 'localhost',
     dialect: 'mysql',
     logging: false
